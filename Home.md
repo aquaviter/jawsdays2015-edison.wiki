@@ -1,6 +1,7 @@
 #EdisonのWiFi設定
 
 ####1.EdisonのUSBをPCに接続
+
 ####2.EdisonのACアダプタを接続
 ####3.シリアルで接続
 
