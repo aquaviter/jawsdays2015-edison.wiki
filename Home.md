@@ -1,8 +1,10 @@
 #EdisonのWiFi設定
 
-####1.EdisonのUSBをPCに接続
+####1.Edisonの接続
 
-####2.EdisonのACアダプタを接続
+EdisonのACアダプタとUSBコンソールケーブルを接続
+https://www.evernote.com/shard/s19/sh/d4668002-4732-4ffa-9eb2-f1e6f2c776cd/5765e913066f062cc543db9dede1d188
+
 ####3.シリアルで接続
 
 xxxxxxは環境依存。
