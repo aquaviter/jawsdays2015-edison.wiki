@@ -5,7 +5,70 @@ http://downloadmirror.intel.com/24698/eng/edison-image-ww05-15.zip
 
 ####1.Edisonの接続
 
-####2.
+####2.外側のEdisonのポートにシリアル接続
+
+####3.PCのエクスプローラから"Edison"ボリュームに
+
+
+
+#初期セットアップ
+
+```
+root@dev26:~# configure_edison --setup
+
+Configure Edison: Device Name
+
+Give this Edison a unique name.
+This will be used for the access point SSID and mDNS address.
+Make it at least five characters long (leave empty to skip): dev26
+Is dev26 correct? [Y or N]: Y
+
+Configure Edison: Device Password
+
+Enter a new password (leave empty to abort)
+This will be used to connect to the access point and login to the device.
+Password: 	*********
+Please enter the password again: 	*********
+
+Configure Edison: Device Name
+
+Give this Edison a unique name.
+This will be used for the access point SSID and mDNS address.
+Make it at least five characters long (leave empty to skip): dev26
+Is dev26 correct? [Y or N]: Y
+
+Do you want to set up wifi? [Y or N]: Y
+
+Configure Edison: WiFi Connection
+
+Scanning: 9 seconds left
+
+Configure Edison: WiFi Connection
+
+Scanning: 1 seconds left
+
+0 :	Rescan for networks
+1 :	Exit WiFi Setup
+2 :	Manually input a hidden SSID
+3 :	AVcontrol
+4 :	Guest
+5 :	ilaw
+6 :	wpa2
+7 :	Mobile
+8 :	GL04P-24DBAC7BDED2
+9 :	na2100GL04P
+
+
+Enter 0 to rescan for networks.
+Enter 1 to exit.
+Enter 2 to input a hidden network SSID.
+Enter a number between 3 to 9 to choose one of the listed network SSIDs: 4
+Is Guest correct? [Y or N]: Y
+
+
+
+```
+
 
 
 #EdisonのWiFi設定
