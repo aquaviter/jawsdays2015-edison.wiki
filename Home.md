@@ -1,3 +1,13 @@
+#ファームウェアアップロード手順
+
+####0.ファームウェアダウンロードし、ローカルに展開
+http://downloadmirror.intel.com/24698/eng/edison-image-ww05-15.zip
+
+####1.Edisonの接続
+
+####2.
+
+
 #EdisonのWiFi設定
 
 ####1.Edisonの接続
