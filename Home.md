@@ -3,7 +3,7 @@
 ####1.Edisonの接続
 
 EdisonのACアダプタとUSBコンソールケーブルを接続
-![イメージ](https://www.dropbox.com/s/xsh0rxdl4s2vlci/IMG_4501.JPG)
+![イメージ](https://s3-ap-northeast-1.amazonaws.com/hideyypub/IMG_4501.JPG)
 
 ####3.シリアルで接続
 
